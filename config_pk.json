@@ -1,0 +1,8 @@
+{
+    "hp_percent": 70,
+    "hp_cooldown": 0.1,
+    "window_title": "SealOnline Plus+",
+    "offset_hp_y": 56,
+    "offset_bar_start_x": 99,
+    "offset_bar_end_x": 282
+}
